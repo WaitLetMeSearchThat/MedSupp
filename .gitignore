@@ -34,3 +34,13 @@ coverage
 
 # Vitest
 __screenshots__/
+
+.vercel
+
+# Environment files (contains sensitive credentials)
+.env
+.env.local
+.env.*.local
+
+# Supabase
+.supabase

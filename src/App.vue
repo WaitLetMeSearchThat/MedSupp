@@ -1,11 +1,31 @@
-<script setup></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <ThemeProvider>
+    <div id="app">
+      <div class="router-content x-4 max-w-4axl mx-auto w-full">
+        <router-view />
+      </div>
+      <Footer/>
+    </div>
+  </ThemeProvider>
 </template>
 
-<style scoped></style>
+<script setup>
+import ThemeProvider from './components/Layout/ThemeProvider.vue'
+import Footer from './components/common/footer.vue';
+</script>
+
+<style scoped>
+#app {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.router-content {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+}
+</style>
+
